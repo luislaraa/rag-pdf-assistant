@@ -46,7 +46,7 @@ class GeminiLLM:
 class AnthropicLLM:
     """Claude via the Anthropic API (``pip install '.[anthropic]'``)."""
 
-    default_model = "claude-opus-5"
+    default_model = "claude-sonnet-5"
 
     def __init__(
         self, model: str | None = None, client: Any | None = None, max_tokens: int = 16000
@@ -77,7 +77,7 @@ class AnthropicLLM:
 class BedrockLLM(AnthropicLLM):
     """Claude on Amazon Bedrock. Uses the standard AWS credential chain and ``AWS_REGION``."""
 
-    default_model = "anthropic.claude-opus-5"
+    default_model = "eu.anthropic.claude-sonnet-5"
 
     def _make_client(self) -> Any:
         region = os.getenv("AWS_REGION") or os.getenv("AWS_DEFAULT_REGION")

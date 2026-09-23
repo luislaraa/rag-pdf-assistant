@@ -89,7 +89,7 @@ from the environment only and are never logged or stored.
 | Variable | Default | Notes |
 | --- | --- | --- |
 | `LLM_PROVIDER` | `gemini` | `gemini`, `anthropic` or `bedrock` |
-| `LLM_MODEL` | provider default | `gemini-2.5-flash`, `claude-opus-5`, `anthropic.claude-opus-5` |
+| `LLM_MODEL` | provider default | `gemini-2.5-flash`, `claude-sonnet-5`, `eu.anthropic.claude-sonnet-5` |
 | `GEMINI_API_KEY` / `ANTHROPIC_API_KEY` / `AWS_REGION` | | Credentials for the chosen provider (Bedrock uses the standard AWS credential chain) |
 | `RAG_PDF_PATH` | `data/sample.pdf` | |
 | `RAG_INDEX_DIR` | `data/chroma_index` | |
