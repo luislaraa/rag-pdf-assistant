@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-pdf-assistant"
+version = "0.2.0"
+description = "Retrieval-augmented Q&A over a PDF: Chroma + MiniLM embeddings + pluggable LLM (Gemini default), with a Streamlit UI."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Luis Lara" }]
+dependencies = [
+    "langchain-core>=0.3",
+    "langchain-text-splitters>=0.3",
+    "langchain-chroma>=0.2",
+    "langchain-huggingface>=0.1",
+    "chromadb>=0.5",
+    "sentence-transformers>=3.0",
+    "pypdf>=5.0",
+    "python-dotenv>=1.0",
+    "streamlit>=1.40",
+    "google-genai>=1.0",
+]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=1.0"]
+bedrock = ["anthropic[bedrock]>=1.0"]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+rag-pdf = "rag_pdf_assistant.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
