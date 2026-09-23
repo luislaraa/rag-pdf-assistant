@@ -100,7 +100,7 @@ def test_bedrock_uses_bedrock_model_id():
         SimpleNamespace(stop_reason="end_turn", content=[SimpleNamespace(type="text", text="x")])
     )
     BedrockLLM(client=client).generate("q")
-    # Bedrock ids are "anthropic.<model>" or a cross-region inference profile such as "eu.anthropic.<model>".
+    # Bedrock ids: "anthropic.<model>" or an inference profile like "eu.anthropic.<model>".
     assert "anthropic." in sent["model"]
 
 
