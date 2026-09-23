@@ -95,12 +95,13 @@ def test_anthropic_adapter_handles_refusal():
     assert "declined" in AnthropicLLM(client=client).generate("q")
 
 
-def test_bedrock_uses_prefixed_model_id():
+def test_bedrock_uses_bedrock_model_id():
     client, sent = _anthropic_client(
         SimpleNamespace(stop_reason="end_turn", content=[SimpleNamespace(type="text", text="x")])
     )
     BedrockLLM(client=client).generate("q")
-    assert sent["model"].startswith("anthropic.")
+    # Bedrock ids are "anthropic.<model>" or a cross-region inference profile such as "eu.anthropic.<model>".
+    assert "anthropic." in sent["model"]
 
 
 def _load_download_script():
