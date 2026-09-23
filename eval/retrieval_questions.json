@@ -1,0 +1,18 @@
+{
+  "document": "arXiv:2407.13193v4 (CC BY 4.0), downloaded by scripts/download_sample.py",
+  "note": "Hand-written questions paraphrasing the paper; expected_pages are 1-based PDF pages where the answer is stated.",
+  "questions": [
+    {"question": "How does HNSW perform approximate nearest neighbour search?", "expected_pages": [9]},
+    {"question": "What is product quantization with an inverted file index (IVFPQ)?", "expected_pages": [9]},
+    {"question": "What are the two branches of logits-based fusion?", "expected_pages": [13]},
+    {"question": "How can retrieved LoRA modules be merged into the generator at inference time?", "expected_pages": [16]},
+    {"question": "What does hybrid retrieval fusion combine?", "expected_pages": [19]},
+    {"question": "How has machine translation evolved from rule-based to neural systems, and how does RAG help?", "expected_pages": [24]},
+    {"question": "What four evaluation focuses are used to categorise RAG evaluation metrics?", "expected_pages": [30]},
+    {"question": "When the knowledge base is not updated, what does training the retriever involve?", "expected_pages": [34]},
+    {"question": "Which libraries pioneered modular RAG pipelines, and how does Haystack differ?", "expected_pages": [37]},
+    {"question": "What is knowledge poisoning in a RAG system?", "expected_pages": [39]},
+    {"question": "Does RAG still matter now that LLMs can handle millions of tokens of context?", "expected_pages": [42]},
+    {"question": "How does GraphRAG build its graph index?", "expected_pages": [44]}
+  ]
+}
